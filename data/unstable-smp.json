@@ -8,8 +8,8 @@
   "accentInk": "#120826",
   "emoji": "💥",
   "background": "drift",
-  "datesLabel": "Auto-updated from the \"in order\" playlist · 156 episodes",
-  "updated": "2026-11-29",
+  "datesLabel": "Auto-updated from the \"in order\" playlist · 157 episodes",
+  "updated": "2026-12-05",
   "eras": [
     {
       "title": "Unstable Universe",
@@ -22,7 +22,7 @@
           "date": "2024+",
           "kind": "Series",
           "seasons": [
-            156
+            157
           ],
           "epAvg": 66,
           "epTitles": [
@@ -182,7 +182,8 @@
               "10,000 VS 10,000 Player Minecraft War",
               "10,000 Player Minecraft War: Nether VS Overworld",
               "10,000 Players Simulate WORLD WAR in Minecraft",
-              "50,000 Player Minecraft War: Nether VS Overworld"
+              "50,000 Player Minecraft War: Nether VS Overworld",
+              "I Explored Beyond the Minecraft Nether"
             ]
           ],
           "epLinks": [
@@ -342,7 +343,8 @@
               "https://www.youtube.com/watch?v=ZT-k42SC7L0&list=PL6f5JSvoyXMbEoNHNxMEcYcJPw8V9dAbL",
               "https://www.youtube.com/watch?v=bHxLy6Qza3M&list=PL6f5JSvoyXMbEoNHNxMEcYcJPw8V9dAbL",
               "https://www.youtube.com/watch?v=qvR50Jh7OmU&list=PL6f5JSvoyXMbEoNHNxMEcYcJPw8V9dAbL",
-              "https://www.youtube.com/watch?v=-YEo4K3UcRk&list=PL6f5JSvoyXMbEoNHNxMEcYcJPw8V9dAbL"
+              "https://www.youtube.com/watch?v=-YEo4K3UcRk&list=PL6f5JSvoyXMbEoNHNxMEcYcJPw8V9dAbL",
+              "https://www.youtube.com/watch?v=rRcSULCJcAI&list=PL6f5JSvoyXMbEoNHNxMEcYcJPw8V9dAbL"
             ]
           ]
         }
