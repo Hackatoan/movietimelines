@@ -23,7 +23,7 @@
     .catch(() => { mineWrap.innerHTML = '<p class="empty">Couldn’t load the franchise list.</p>'; });
 
   function loadOne(id) {
-    return fetch(`data/${id}.json`, { cache: 'no-cache' })
+    return fetch(`data/${id}.json`)
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => {
         if (!data) return null;
